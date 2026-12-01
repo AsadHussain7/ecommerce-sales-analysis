@@ -194,11 +194,11 @@
 -- GROUP BY payment_methods.payment_type;
 
 
--- INSIGHT: 
+-- INSIGHT:
 -- Total sales are 5.87M with an average order value of 170.01.
 -- South is the top region (1.30M) and Central is the lowest (0.94M).
--- Electronics is the top category (3.32M) and also has the highest average profit margin (55.7),
--- while Grocery has a negative average margin (-2.26), so it loses money on average.
+-- Electronics is the top category (3.32M) and also has the highest average profit per order (55.7),
+-- while Grocery has a negative average profit per order (-2.26), so it loses money on average.
 -- Online payments generate 5.15M in sales, compared to 0.72M for Cash on Delivery.
 
 
@@ -353,7 +353,7 @@
 -- GROUP BY region;
 
 -- CREATE VIEW vw_category_performance AS
--- SELECT category,COUNT(order_id) AS total_orders,SUM(total_amount) AS total_sales,AVG(profit_margin) AS avg_profit_margin
+-- SELECT category,COUNT(order_id) AS total_orders,SUM(total_amount) AS total_sales,AVG(profit_margin) AS avg_profit_per_order
 -- FROM ecommerce_sales
 -- GROUP BY category;
 
