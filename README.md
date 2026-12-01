@@ -13,7 +13,7 @@ Dataset: Kaggle e-commerce sales dataset.
 ## Key findings
 - Total sales: 5.87M, average order value: 170.01
 - South is the top region (1.30M); Electronics is 3.32M of sales
-- Grocery has a negative average profit margin (-2.26)
+- Grocery has a negative average profit per order (-2.26)
 - 1,903 orders were returned; Online orders account for 1,691 of them
 - December 2024 is the best month (278,154)
 
