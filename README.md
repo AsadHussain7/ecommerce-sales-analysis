@@ -1,4 +1,4 @@
-# E-commerce Sales Analysis (MySQL)
+# E-commerce Sales Analysis (MySQL & Power BI)
 
 Analysis of 34,500 e-commerce orders (Sep 2023 - Sep 2025) using MySQL.
 Dataset: Kaggle e-commerce sales dataset.
@@ -22,3 +22,31 @@ MySQL: GROUP BY/HAVING, CASE WHEN, JOINs, UNION ALL, ROLLUP, subqueries, views, 
 
 ## File
 ecommerce_sales_analysis.sql
+
+
+## Power BI Dashboard
+Built a 3-page interactive dashboard on the same ecommerce data (exported from MySQL).
+
+![Overview](Power%20BI/01_overview.png)
+![Detail View](Power%20BI/02_detail_view.png)
+![AI Insights](Power%20BI/03_ai_insights.png)
+
+## Dashboard Pages
+- Overview: KPI cards, slicers (Year, Region, Category), sales by region and category, returns by payment method, monthly sales trend
+- Detail View: profit by category, delivery days by region, average order value by category, returns (Online vs COD), return rate by month and payment method
+- AI Insights: daily sales with anomaly detection, decomposition tree, key influencers for returns
+
+## Power BI Findings
+- Total sales 5.87M from 34,500 orders; average order value 170.01
+- Return rate is 5.52%; 89% of returned orders are Online payments (1,691 of 1,903)
+- Average delivery time is 4.81 days
+- Fashion orders are about 1.8x more likely to be returned than average (key influencers)
+
+## Note
+Data runs 12 Sep 2023 - 11 Sep 2025. The first and last Septembers are partial, so the September dip in the monthly trend is not a real decline.
+
+## Power BI Skills
+Power Query (cleaning), data modeling (one-to-many relationship), DAX (SUM, DISTINCTCOUNT, DIVIDE, CALCULATE, AVERAGE), slicers, page navigation buttons, decomposition tree, key influencers, anomaly detection
+
+## Power BI Files
+Power BI folder: .pbix file and screenshots
