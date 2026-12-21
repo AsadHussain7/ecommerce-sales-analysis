@@ -1,4 +1,4 @@
-# E-commerce Sales Analysis (MySQL & Power BI)
+# E-commerce Sales Analysis (MySQL, Power BI & Excel)
 
 Analysis of 34,500 e-commerce orders (Sep 2023 - Sep 2025) using MySQL.
 Dataset: Kaggle e-commerce sales dataset.
@@ -50,3 +50,22 @@ Power Query (cleaning), data modeling (one-to-many relationship), DAX (SUM, DIST
 
 ## Power BI Files
 Power BI folder: .pbix file and screenshots
+
+
+## Excel Analysis
+
+Built an Excel dashboard on the same dataset (34,500 orders).
+
+- Loaded data with Power Query; helper columns: Year, Month, Return Status, Payment Type (XLOOKUP)
+- KPIs using SUM, COUNTA, COUNTIF, SUMIFS
+- 4 PivotTables (Region, Category, Month x Year, Returns by Payment Type) with conditional formatting
+- Pivot charts and 4 slicers (Region, Category, Year, Payment Type)
+- Key Insights sheet
+
+**Key results:** Total Sales 5.87M | AOV 170.01 | Return rate 5.52% | Top region: South (1.30M) | Top category: Electronics (3.32M) | Best month: Dec 2024
+
+Note: Sep 2023 and Sep 2025 are partial months. KPI cards are static (they do not change with slicers).
+
+![Excel Dashboard](Excel%20Project/01_dashboard.png)
+
+File: `Excel Project/ecommerce_excel_analysis_v2.xlsx`
