@@ -67,5 +67,7 @@ Built an Excel dashboard on the same dataset (34,500 orders).
 Note: Sep 2023 and Sep 2025 are partial months. KPI cards are static (they do not change with slicers).
 
 ![Excel Dashboard](Excel%20Project/01_dashboard.png)
+![Pivot Tables](Excel%20Project/02_pivots.png)
+![Key Insights](Excel%20Project/03_insights.png)
 
 File: `Excel Project/ecommerce_excel_analysis_v2.xlsx`
